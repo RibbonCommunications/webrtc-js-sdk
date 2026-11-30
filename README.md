@@ -14,8 +14,8 @@ To install a particular build branch or beta branch with the Github URL, run:
 
 ### In the browser :
 ```html
-<script src="https://unpkg.com/@rbbn/webrtc-js-sdk@6.17.0/dist/webrtc.js"
-  integrity="sha384-80SOKT41yWdm6RxKEXYOuZpUmoPrLU0SnoNmURNazvmHhyzGlsv+L7JAiXndocX1"
+<script src="https://unpkg.com/@rbbn/webrtc-js-sdk@6.18.0/dist/webrtc.js"
+  integrity="sha384-vKjtExV2XKBLfDpIexTK5zLo5QVaHAX57c80mKT8xPFzIMObCg82WsNRcMss3EPj"
   crossorigin="anonymous">
 </script>
 ```

@@ -7,6 +7,8 @@ Ribbon WebRTC SDK change log.
 - This project adheres to [Semantic Versioning](http://semver.org/).
 - This change log follows [keepachangelog.com](http://keepachangelog.com/) recommendations.
 
+## 6.18.0 - 2026-11-30
+
 ## 6.17.0 - 2026-03-25
 
 ### Added
