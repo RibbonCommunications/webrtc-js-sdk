@@ -14,8 +14,8 @@ To install a particular build with the Github URL, run:
 
 ### In the browser :
 ```html
-<script src="https://unpkg.com/@rbbn/webrtc-js-sdk@7.17.0/dist/webrtc.js"
-  integrity="sha384-JArGbZejinuye/WqAU1aIDe9imvNdM9muGRDyd84SN/y+w0NqqvnoLlIWPTshuov"
+<script src="https://unpkg.com/@rbbn/webrtc-js-sdk@7.18.0/dist/webrtc.js"
+  integrity="sha384-wJi2ctuk4jcVb3YBB5ziuY8OpFtq27c8tQa9gjoSH9ois33bQvuZLq56fKBIV4D2"
   crossorigin="anonymous">
 </script>
 ```
